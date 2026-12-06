@@ -60,7 +60,7 @@ const PRICING_DATA = {
         { "id": "gemini-3.5-flash-lite", "name": "Gemini 3.5 Flash-Lite", "input_per_mtok": 0.30, "output_per_mtok": 2.50, "context_window": 1000000, "notes": "キャッシュ入力$0.03", "deprecated": false },
         { "id": "gemini-3-flash", "name": "Gemini 3 Flash", "input_per_mtok": 0.50, "output_per_mtok": 3.0, "context_window": 1000000, "notes": "", "deprecated": false },
         { "id": "gemini-3.1-flash-lite", "name": "Gemini 3.1 Flash-Lite", "input_per_mtok": 0.25, "output_per_mtok": 1.50, "context_window": 1000000, "notes": "", "deprecated": false },
-        { "id": "gemini-2.5-pro", "name": "Gemini 2.5 Pro", "input_per_mtok": 1.25, "output_per_mtok": 10.0, "context_window": 1000000, "notes": "200K超は $2.50/$15。2026/10/16 廃止予定だった（公式表には残存）", "deprecated": true },
+        { "id": "gemini-2.5-pro", "name": "Gemini 2.5 Pro", "input_per_mtok": 1.25, "output_per_mtok": 10.0, "context_window": 1000000, "notes": "2026/12/1 廃止。リクエストは3.8 Flashへ自動転送され、3.8 Flash料金で課金", "deprecated": true },
         { "id": "gemini-2.5-flash-lite", "name": "Gemini 2.5 Flash-Lite", "input_per_mtok": 0.10, "output_per_mtok": 0.40, "context_window": 1000000, "notes": "2026/10/16 廃止予定だった（公式表には残存）", "deprecated": true }
       ]
     },
