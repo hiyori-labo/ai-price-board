@@ -25,6 +25,8 @@ TARGETS = [
     # 2026/11: ai.google.dev から aistudio.google.com へ移転。HTML版は本文がJS描画で取得できないため .md 版を監視
     {"name": "Google",    "url": "https://aistudio.google.com/docs/pricing.md"},
     {"name": "xAI",       "url": "https://x.ai/api"},
+    # 2026/12: 公式ドキュメントの .md 版を監視
+    {"name": "Meta",      "url": "https://dev.meta.ai/docs/pricing-rate-limits.md"},
 ]
 
 SNAP_DIR = Path("snapshots")

@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI API 料金ボード — ChatGPT / Gemini / Claude / Grok</title>
+<title>AI API 料金ボード — ChatGPT / Gemini / Claude / Grok / Muse</title>
 <meta property="og:title" content="AI API 料金ボード">
-<meta property="og:description" content="ChatGPT / Gemini / Claude / Grok の単価を1画面で比較。コスト計算機つき。">
+<meta property="og:description" content="ChatGPT / Gemini / Claude / Grok / Muse の単価を1画面で比較。コスト計算機つき。">
 <meta property="og:url" content="https://ai-price.hiyori-labo.com/">
 <meta property="og:image" content="https://ai-price.hiyori-labo.com/ogp.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AI API 料金ボード">
-<meta name="twitter:description" content="ChatGPT・Gemini・Claude・Grok など主要AI APIの料金を1画面で比較。コスト計算機つき。">
-<meta name="description" content="ChatGPT・Gemini・Claude・Grok など主要AI APIの料金を1画面で比較。入出力トークン単価の一覧表とコスト計算機つき。">
+<meta name="twitter:description" content="ChatGPT・Gemini・Claude・Grok・Muse など主要AI APIの料金を1画面で比較。コスト計算機つき。">
+<meta name="description" content="ChatGPT・Gemini・Claude・Grok・Muse など主要AI APIの料金を1画面で比較。入出力トークン単価の一覧表とコスト計算機つき。">
 <link rel="canonical" href="https://ai-price.hiyori-labo.com/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <script type="application/ld+json">
@@ -21,7 +21,7 @@
   "@type": "WebApplication",
   "name": "AI API 料金ボード",
   "url": "https://ai-price.hiyori-labo.com/",
-  "description": "ChatGPT・Gemini・Claude・Grok など主要AI APIの料金を1画面で比較。コスト計算機つき。",
+  "description": "ChatGPT・Gemini・Claude・Grok・Muse など主要AI APIの料金を1画面で比較。コスト計算機つき。",
   "applicationCategory": "UtilityApplication",
   "operatingSystem": "All",
   "offers": {
@@ -114,6 +114,7 @@
   .p-openai{background:#E1F0EA;color:#1E6B52}
   .p-google{background:#E4EBFA;color:#2B54A8}
   .p-xai{background:#E8E8EC;color:#44444E}
+  .p-meta{background:#ECE6F8;color:#5B3D99}
   .price-main{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:14.5px}
   .price-jpy{display:block;font-size:11px;color:var(--ink-soft);font-family:"IBM Plex Mono",monospace}
   .ctx{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--ink-soft)}
@@ -208,7 +209,7 @@
   <header>
     <div class="brand">
       <h1>AI API 料金ボード</h1>
-      <div class="sub">ChatGPT / Gemini / Claude / Grok の入出力単価を1画面で比較 ・ データ更新日 <span class="mono" id="lastUpdated"></span></div>
+      <div class="sub">ChatGPT / Gemini / Claude / Grok / Muse の入出力単価を1画面で比較 ・ データ更新日 <span class="mono" id="lastUpdated"></span></div>
     </div>
     <div class="rate-box">
       <label for="jpyRate">為替レート</label>

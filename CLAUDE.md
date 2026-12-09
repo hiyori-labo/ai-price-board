@@ -2,7 +2,7 @@
 
 ## プロジェクト概要
 
-ChatGPT / Gemini / Claude / Grok のAPI料金を一覧比較する静的サイト。
+ChatGPT / Gemini / Claude / Grok / Muse のAPI料金を一覧比較する静的サイト。
 GitHub Pagesで公開: https://ai-price.hiyori-labo.com/
 
 - 料金データは `data.js` の `PRICING_DATA`(JSON)で手動管理
