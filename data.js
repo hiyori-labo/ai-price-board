@@ -4,7 +4,7 @@
    index.html から <script src="data.js"> で読み込まれる
    ===================================================== */
 const PRICING_DATA = {
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-12",
   "providers": [
     {
       "id": "anthropic", "name": "Anthropic",
@@ -29,9 +29,10 @@ const PRICING_DATA = {
       "id": "openai", "name": "OpenAI",
       "pricing_url": "https://developers.openai.com/api/docs/pricing",
       "models": [
-        { "id": "gpt-6.2-astra", "name": "GPT-6.2 Astra", "input_per_mtok": 8.0, "output_per_mtok": 40.0, "context_window": 1050000, "notes": "最上位モデル。6 Astraから20%値下げ。キャッシュ入力$0.40。Fast mode: 2倍", "deprecated": false },
+        { "id": "gpt-6.3-astra", "name": "GPT-6.3 Astra", "input_per_mtok": 8.0, "output_per_mtok": 40.0, "context_window": 1050000, "notes": "最上位モデル。6.2 Astraと同額。272K超は$16/$60。キャッシュ入力$0.40。Fast mode: 2倍", "deprecated": false },
+        { "id": "gpt-6.2-astra", "name": "GPT-6.2 Astra", "input_per_mtok": 8.0, "output_per_mtok": 40.0, "context_window": 1050000, "notes": "6 Astraから20%値下げ。キャッシュ入力$0.40。Fast mode: 2倍", "deprecated": false },
         { "id": "gpt-6.2-sol", "name": "GPT-6.2 Sol", "input_per_mtok": 2.0, "output_per_mtok": 10.0, "context_window": 1050000, "notes": "キャッシュ入力$0.10。Fast mode: 2倍", "deprecated": false },
-        { "id": "gpt-6-astra", "name": "GPT-6 Astra", "input_per_mtok": 10.0, "output_per_mtok": 50.0, "context_window": 1050000, "notes": "最上位モデル。キャッシュ入力$1.00。Fast mode: 2倍", "deprecated": false },
+        { "id": "gpt-6-astra", "name": "GPT-6 Astra", "input_per_mtok": 10.0, "output_per_mtok": 50.0, "context_window": 1050000, "notes": "キャッシュ入力$1.00。Fast mode: 2倍", "deprecated": false },
         { "id": "gpt-6.1-sol", "name": "GPT-6.1 Sol", "input_per_mtok": 2.0, "output_per_mtok": 10.0, "context_window": 1050000, "notes": "キャッシュ入力$0.10。Fast mode: 2倍", "deprecated": false },
         { "id": "gpt-6.1-terra", "name": "GPT-6.1 Terra", "input_per_mtok": 1.0, "output_per_mtok": 5.0, "context_window": 1050000, "notes": "バランス型ティア。キャッシュ入力$0.05。Fast mode: 2倍", "deprecated": false },
         { "id": "gpt-6-sol", "name": "GPT-6 Sol", "input_per_mtok": 2.0, "output_per_mtok": 10.0, "context_window": 1050000, "notes": "キャッシュ入力$0.20。旧世代（公式表の All models に掲載）", "deprecated": true },
