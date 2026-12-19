@@ -4,7 +4,7 @@
    index.html から <script src="data.js"> で読み込まれる
    ===================================================== */
 const PRICING_DATA = {
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-19",
   "providers": [
     {
       "id": "anthropic", "name": "Anthropic",
@@ -51,7 +51,8 @@ const PRICING_DATA = {
       "models": [
         { "id": "gemini-4-carbon", "name": "Gemini 4 Carbon", "input_per_mtok": 4.0, "output_per_mtok": 20.0, "context_window": 1000000, "notes": "最上位の推論モデル。キャッシュ入力$0.20。無料枠なし", "deprecated": false },
         { "id": "gemini-4-neon", "name": "Gemini 4 Neon", "input_per_mtok": 3.0, "output_per_mtok": 15.0, "context_window": 1000000, "notes": "Gemini 4の標準ティア。キャッシュ入力$0.15。無料枠なし", "deprecated": false },
-        { "id": "gemini-4-argon", "name": "Gemini 4 Argon", "input_per_mtok": 4.0, "output_per_mtok": 20.0, "context_window": 1000000, "notes": "キャッシュ入力$0.20。無料枠なし", "deprecated": false },
+        { "id": "gemini-4-argon", "name": "Gemini 4 Argon", "input_per_mtok": 4.0, "output_per_mtok": 20.0, "context_window": 1000000, "notes": "2026/12/15 廃止。リクエストはGemini 4 Carbonへ自動転送", "deprecated": true },
+        { "id": "gemini-helium", "name": "Gemini Helium", "input_per_mtok": 1.5, "output_per_mtok": 7.5, "context_window": 1000000, "notes": "Hydrogen後継の高効率モデル。キャッシュ入力$0.075（暗黙のみ）。無料枠あり", "deprecated": false },
         { "id": "gemini-4-hydrogen", "name": "Gemini 4 Hydrogen", "input_per_mtok": 1.5, "output_per_mtok": 7.5, "context_window": 1000000, "notes": "Gemini 4の軽量ティア。キャッシュ入力$0.075。無料枠あり", "deprecated": false },
         { "id": "gemini-3.1-pro", "name": "Gemini 3.1 Pro", "input_per_mtok": 2.0, "output_per_mtok": 12.0, "context_window": 2000000, "notes": "200K超は $4/$18 に上昇", "deprecated": false },
         { "id": "gemini-3.8-flash", "name": "Gemini 3.8 Flash", "input_per_mtok": 0.75, "output_per_mtok": 3.75, "context_window": 1000000, "notes": "2026/12/31まで導入価格。以降 $1.50/$7.50", "deprecated": false },
@@ -81,8 +82,8 @@ const PRICING_DATA = {
       "pricing_url": "https://dev.meta.ai/docs/pricing-rate-limits",
       "models": [
         { "id": "muse-wonder-1.0", "name": "Muse Wonder 1.0", "input_per_mtok": 4.0, "output_per_mtok": 20.0, "context_window": 1000000, "notes": "最上位の推論・エージェントモデル。キャッシュ入力$0.20", "deprecated": false },
-        { "id": "muse-spark-1.3", "name": "Muse Spark 1.3", "input_per_mtok": 1.25, "output_per_mtok": 4.25, "context_window": 1000000, "notes": "1.2/1.1と同額。キャッシュ入力$0.15。Contributor版は$0.10/$0.20（学習利用あり）", "deprecated": false },
-        { "id": "muse-ember-1.1", "name": "Muse Ember 1.1", "input_per_mtok": 0.07, "output_per_mtok": 0.35, "context_window": 1000000, "notes": "2026/12/15(PT)まで無料。キャッシュ入力$0.002。長文割増なし", "deprecated": false }
+        { "id": "muse-spark-1.3", "name": "Muse Spark 1.3", "input_per_mtok": 1.25, "output_per_mtok": 4.25, "context_window": 1000000, "notes": "1.2/1.1と同額。キャッシュ入力$0.15", "deprecated": false },
+        { "id": "muse-ember-1.1", "name": "Muse Ember 1.1", "input_per_mtok": 0.07, "output_per_mtok": 0.35, "context_window": 1000000, "notes": "キャッシュ入力$0.002。長文割増なし", "deprecated": false }
       ]
     }
   ]
