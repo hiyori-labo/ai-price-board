@@ -4,7 +4,7 @@
    index.html から <script src="data.js"> で読み込まれる
    ===================================================== */
 const PRICING_DATA = {
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "providers": [
     {
       "id": "anthropic", "name": "Anthropic",
@@ -35,14 +35,19 @@ const PRICING_DATA = {
         { "id": "gpt-6-astra", "name": "GPT-6 Astra", "input_per_mtok": 10.0, "output_per_mtok": 50.0, "context_window": 1050000, "notes": "キャッシュ入力$1.00。Fast mode: 2倍", "deprecated": false },
         { "id": "gpt-6.1-sol", "name": "GPT-6.1 Sol", "input_per_mtok": 2.0, "output_per_mtok": 10.0, "context_window": 1050000, "notes": "キャッシュ入力$0.10。Fast mode: 2倍", "deprecated": false },
         { "id": "gpt-6.1-terra", "name": "GPT-6.1 Terra", "input_per_mtok": 1.0, "output_per_mtok": 5.0, "context_window": 1050000, "notes": "バランス型ティア。キャッシュ入力$0.05。Fast mode: 2倍", "deprecated": false },
-        { "id": "gpt-6-sol", "name": "GPT-6 Sol", "input_per_mtok": 2.0, "output_per_mtok": 10.0, "context_window": 1050000, "notes": "キャッシュ入力$0.20。旧世代（公式表の All models に掲載）", "deprecated": true },
+        { "id": "gpt-6-sol", "name": "GPT-6 Sol", "input_per_mtok": 2.0, "output_per_mtok": 10.0, "context_window": 1050000, "notes": "272K超は$4/$15。キャッシュ入力$0.20。Fast mode: 2倍", "deprecated": false },
         { "id": "gpt-6-luna", "name": "GPT-6 Luna", "input_per_mtok": 0.10, "output_per_mtok": 0.50, "context_window": 1050000, "notes": "軽量ティア。キャッシュ入力$0.01", "deprecated": false },
-        { "id": "gpt-5.6-sol", "name": "GPT-5.6 Sol", "input_per_mtok": 5.0, "output_per_mtok": 30.0, "context_window": 1050000, "notes": "キャッシュ入力$0.50。旧世代（公式表の All models に掲載）", "deprecated": true },
-        { "id": "gpt-5.6-terra", "name": "GPT-5.6 Terra", "input_per_mtok": 2.0, "output_per_mtok": 12.0, "context_window": 1050000, "notes": "キャッシュ入力$0.20。旧世代（公式表の All models に掲載）", "deprecated": true },
-        { "id": "gpt-5.6-luna", "name": "GPT-5.6 Luna", "input_per_mtok": 0.20, "output_per_mtok": 1.20, "context_window": 1050000, "notes": "キャッシュ入力$0.02。旧世代（公式表の All models に掲載）", "deprecated": true },
-        { "id": "gpt-5.5", "name": "GPT-5.5", "input_per_mtok": 5.0, "output_per_mtok": 30.0, "context_window": 1000000, "notes": "272K超の入力は入力2倍・出力1.5倍", "deprecated": true },
-        { "id": "gpt-5.4", "name": "GPT-5.4", "input_per_mtok": 2.5, "output_per_mtok": 15.0, "context_window": 1000000, "notes": "長コンテキストは別レート", "deprecated": true },
-        { "id": "gpt-5.4-nano", "name": "GPT-5.4 nano", "input_per_mtok": 0.20, "output_per_mtok": 1.25, "context_window": 1000000, "notes": "", "deprecated": true }
+        { "id": "gpt-5.6-sol", "name": "GPT-5.6 Sol", "input_per_mtok": 5.0, "output_per_mtok": 30.0, "context_window": 1050000, "notes": "272K超は$10/$45。キャッシュ入力$0.50。Fast mode: 2倍", "deprecated": false },
+        { "id": "gpt-5.6-terra", "name": "GPT-5.6 Terra", "input_per_mtok": 2.0, "output_per_mtok": 12.0, "context_window": 1050000, "notes": "272K超は$4/$18。キャッシュ入力$0.20。Fast mode: 2倍", "deprecated": false },
+        { "id": "gpt-5.6-luna", "name": "GPT-5.6 Luna", "input_per_mtok": 0.20, "output_per_mtok": 1.20, "context_window": 1050000, "notes": "272K超は$0.40/$1.80。キャッシュ入力$0.02。Fast mode: 2倍", "deprecated": false },
+        { "id": "gpt-5.5", "name": "GPT-5.5", "input_per_mtok": 5.0, "output_per_mtok": 30.0, "context_window": 1050000, "notes": "272K超は$10/$45。キャッシュ入力$0.50。Fast mode: 2.5倍", "deprecated": false },
+        { "id": "gpt-5.5-pro", "name": "GPT-5.5 Pro", "input_per_mtok": 30.0, "output_per_mtok": 180.0, "context_window": 1050000, "notes": "Responses API専用。272K超は$60/$270", "deprecated": false },
+        { "id": "gpt-5.4", "name": "GPT-5.4", "input_per_mtok": 2.5, "output_per_mtok": 15.0, "context_window": 1050000, "notes": "272K超は$5/$22.50。キャッシュ入力$0.25。Fast mode: 2倍", "deprecated": false },
+        { "id": "gpt-5.4-pro", "name": "GPT-5.4 Pro", "input_per_mtok": 30.0, "output_per_mtok": 180.0, "context_window": 1050000, "notes": "Responses API専用。272K超は$60/$270", "deprecated": false },
+        { "id": "gpt-5.4-mini", "name": "GPT-5.4 mini", "input_per_mtok": 0.75, "output_per_mtok": 4.50, "context_window": 400000, "notes": "キャッシュ入力$0.075。Fast mode: 2倍", "deprecated": false },
+        { "id": "gpt-5.4-nano", "name": "GPT-5.4 nano", "input_per_mtok": 0.20, "output_per_mtok": 1.25, "context_window": 400000, "notes": "2027/4/1廃止予定（公式非推奨）。推奨後継はGPT-6 Luna", "deprecated": true },
+        { "id": "gpt-5.2", "name": "GPT-5.2", "input_per_mtok": 1.75, "output_per_mtok": 14.0, "context_window": 400000, "notes": "キャッシュ入力$0.175。Fast mode: 2倍", "deprecated": false },
+        { "id": "gpt-5.2-pro", "name": "GPT-5.2 Pro", "input_per_mtok": 21.0, "output_per_mtok": 168.0, "context_window": 400000, "notes": "Responses API専用", "deprecated": false }
       ]
     },
     {
