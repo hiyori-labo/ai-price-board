@@ -4,7 +4,7 @@
    index.html から <script src="data.js"> で読み込まれる
    ===================================================== */
 const PRICING_DATA = {
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-22",
   "providers": [
     {
       "id": "anthropic", "name": "Anthropic",
@@ -13,11 +13,13 @@ const PRICING_DATA = {
         { "id": "claude-fable-5-2", "name": "Claude Fable 5.2", "input_per_mtok": 8.0, "output_per_mtok": 40.0, "context_window": 1000000, "notes": "5.1から20%値下げ・最大30%高速。Fastモードは2倍料金", "deprecated": false },
         { "id": "claude-fable-5-1", "name": "Claude Fable 5.1", "input_per_mtok": 10.0, "output_per_mtok": 50.0, "context_window": 1000000, "notes": "Fable 5後継。長時間エージェント向け", "deprecated": false },
         { "id": "claude-fable-5", "name": "Claude Fable 5", "input_per_mtok": 10.0, "output_per_mtok": 50.0, "context_window": 1000000, "notes": "", "deprecated": false },
+        { "id": "claude-opus-5-6", "name": "Claude Opus 5.6", "input_per_mtok": 4.0, "output_per_mtok": 20.0, "context_window": 1000000, "notes": "Opus 5.5後継・同額。Fastモードは2倍料金(Google Cloud先行)", "deprecated": false },
         { "id": "claude-opus-5-5", "name": "Claude Opus 5.5", "input_per_mtok": 4.0, "output_per_mtok": 20.0, "context_window": 1000000, "notes": "Opus 5より効率化。標準ワークロードで約40%コスト削減", "deprecated": false },
         { "id": "claude-opus-5", "name": "Claude Opus 5", "input_per_mtok": 5.0, "output_per_mtok": 25.0, "context_window": 1000000, "notes": "Fastモードは2倍料金($10/$50)。Effort制御に対応", "deprecated": false },
         { "id": "claude-opus-4-8", "name": "Claude Opus 4.8", "input_per_mtok": 5.0, "output_per_mtok": 25.0, "context_window": 1000000, "notes": "Fastモードは2倍料金", "deprecated": false },
         { "id": "claude-opus-4-7", "name": "Claude Opus 4.7", "input_per_mtok": 5.0, "output_per_mtok": 25.0, "context_window": 1000000, "notes": "旧世代Opus。新トークナイザーで実質コスト増（約30%）", "deprecated": false },
         { "id": "claude-opus-4-6", "name": "Claude Opus 4.6", "input_per_mtok": 5.0, "output_per_mtok": 25.0, "context_window": 1000000, "notes": "旧世代Opus", "deprecated": false },
+        { "id": "claude-sonnet-5-6", "name": "Claude Sonnet 5.6", "input_per_mtok": 2.0, "output_per_mtok": 10.0, "context_window": 1000000, "notes": "Sonnet 5.5後継・同額。日常コーディング・知識ワーク向け", "deprecated": false },
         { "id": "claude-sonnet-5-5", "name": "Claude Sonnet 5.5", "input_per_mtok": 2.0, "output_per_mtok": 10.0, "context_window": 1000000, "notes": "Sonnet 5より30%高速。Adaptive thinking搭載", "deprecated": false },
         { "id": "claude-sonnet-5", "name": "Claude Sonnet 5", "input_per_mtok": 2.0, "output_per_mtok": 10.0, "context_window": 1000000, "notes": "", "deprecated": false },
         { "id": "claude-sonnet-4-6", "name": "Claude Sonnet 4.6", "input_per_mtok": 3.0, "output_per_mtok": 15.0, "context_window": 1000000, "notes": "", "deprecated": false },
