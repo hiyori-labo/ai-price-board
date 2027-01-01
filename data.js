@@ -4,7 +4,7 @@
    index.html から <script src="data.js"> で読み込まれる
    ===================================================== */
 const PRICING_DATA = {
-  "last_updated": "2026-12-22",
+  "last_updated": "2027-01-01",
   "providers": [
     {
       "id": "anthropic", "name": "Anthropic",
@@ -62,9 +62,9 @@ const PRICING_DATA = {
         { "id": "gemini-helium", "name": "Gemini Helium", "input_per_mtok": 1.5, "output_per_mtok": 7.5, "context_window": 1000000, "notes": "Hydrogen後継の高効率モデル。キャッシュ入力$0.075（暗黙のみ）。無料枠あり", "deprecated": false },
         { "id": "gemini-4-hydrogen", "name": "Gemini 4 Hydrogen", "input_per_mtok": 1.5, "output_per_mtok": 7.5, "context_window": 1000000, "notes": "Gemini 4の軽量ティア。キャッシュ入力$0.075。無料枠あり", "deprecated": false },
         { "id": "gemini-3.1-pro", "name": "Gemini 3.1 Pro", "input_per_mtok": 2.0, "output_per_mtok": 12.0, "context_window": 2000000, "notes": "200K超は $4/$18 に上昇", "deprecated": false },
-        { "id": "gemini-3.8-flash", "name": "Gemini 3.8 Flash", "input_per_mtok": 0.75, "output_per_mtok": 3.75, "context_window": 1000000, "notes": "2026/12/31まで導入価格。以降 $1.50/$7.50", "deprecated": false },
-        { "id": "gemini-3.7-flash", "name": "Gemini 3.7 Flash", "input_per_mtok": 0.75, "output_per_mtok": 3.75, "context_window": 1000000, "notes": "2026/12/31まで導入価格。以降 $1.50/$7.50。3.8 Flashへ自動ルーティング", "deprecated": true },
-        { "id": "gemini-3.6-flash", "name": "Gemini 3.6 Flash", "input_per_mtok": 0.75, "output_per_mtok": 3.75, "context_window": 1000000, "notes": "2026/12/31まで導入価格。以降 $1.50/$7.50", "deprecated": false },
+        { "id": "gemini-3.8-flash", "name": "Gemini 3.8 Flash", "input_per_mtok": 1.5, "output_per_mtok": 7.5, "context_window": 1000000, "notes": "2027/1/1から通常価格。キャッシュ入力$0.15。無料枠あり", "deprecated": false },
+        { "id": "gemini-3.7-flash", "name": "Gemini 3.7 Flash", "input_per_mtok": 1.5, "output_per_mtok": 7.5, "context_window": 1000000, "notes": "3.8 Flashへ自動ルーティング（2027/1/1から通常価格）", "deprecated": true },
+        { "id": "gemini-3.6-flash", "name": "Gemini 3.6 Flash", "input_per_mtok": 1.5, "output_per_mtok": 7.5, "context_window": 1000000, "notes": "2027/1/1から通常価格。キャッシュ入力$0.15。無料枠あり", "deprecated": false },
         { "id": "gemini-3.5-flash", "name": "Gemini 3.5 Flash", "input_per_mtok": 1.5, "output_per_mtok": 9.0, "context_window": 1000000, "notes": "公式料金ページから削除済み", "deprecated": true },
         { "id": "gemini-3.5-flash-lite", "name": "Gemini 3.5 Flash-Lite", "input_per_mtok": 0.30, "output_per_mtok": 2.50, "context_window": 1000000, "notes": "キャッシュ入力$0.03", "deprecated": false },
         { "id": "gemini-3-flash", "name": "Gemini 3 Flash", "input_per_mtok": 0.50, "output_per_mtok": 3.0, "context_window": 1000000, "notes": "", "deprecated": false },
